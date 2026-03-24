@@ -55,7 +55,7 @@ app.post("/signin", function(req, res){
 })
 
 
-//for making/creating a new note (AUTHENTICATED ENDPOINT)
+//for making/creating a new note (AUTHENTICATED ENDPOINT) POST create a note
 
 app.post("/notes", authmiddleware, function(req, res){
 
@@ -68,7 +68,7 @@ app.post("/notes", authmiddleware, function(req, res){
     })
 })
 
-//for getting all the notes of that specific user (AUTHENTICATED ENDPOINT)
+//for getting all the notes of that specific user (AUTHENTICATED ENDPOINT) GET
 app.get("/notes", authmiddleware, function(req, res){
 
     const username = req.username;
